@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Sunshine 🌻</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fff8dc, #ffe066);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      padding: 80px 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: white;
+      max-width: 520px;
+      margin: auto;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #b8860b;
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ffcc00;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffb703;
+      transform: scale(1.05);
+    }
+
+    .message-box {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #b8860b;
+      min-height: 40px;
+      transition: 0.3s;
+    }
+
+    .sunflower {
+      position: absolute;
+      font-size: 30px;
+      animation: float 10s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); }
+      100% { transform: translateY(-10vh); }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="sunflower" style="left: 10%; animation-duration: 12s;">🌻</div>
+  <div class="sunflower" style="left: 30%; animation-duration: 15s;">🌻</div>
+  <div class="sunflower" style="left: 50%; animation-duration: 10s;">🌻</div>
+  <div class="sunflower" style="left: 70%; animation-duration: 18s;">🌻</div>
+  <div class="sunflower" style="left: 85%; animation-duration: 14s;">🌻</div>
+
+  <div class="container">
+    <div class="card">
+      <h1>Happy Valentine’s Day 🌻</h1>
+      <p>
+        Baby (JPM),<br><br>
+        You’re my sunshine, even from miles away.
+      </p>
+
+      <button onclick="nextMessage()">Click me, Baby 🌻</button>
+
+      <div class="message-box" id="message"></div>
+
+      <p style="margin-top:30px;">
+        By your love Ara 🤍
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    const messages = [
+      "I miss you more than I admit 🤍",
+      "You’re my safest place.",
+      "Distance is temporary. We aren’t.",
+      "I still smile at your texts.",
+      "You’re my favorite notification.",
+      "I choose you. Every single time.",
+      "You’re stuck with me forever 🌻"
+    ];
+
+    let index = 0;
+
+    function nextMessage() {
+      document.getElementById("message").innerText = messages[index];
+      index = (index + 1) % messages.length;
+    }
+  </script>
+
+</body>
+</html>
